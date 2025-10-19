@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/registro.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Registro - Doña Mantequilla</title>
+</head>
+<body>
+
+   <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Ir a inicio">
+                    <img src="../Imagenes/Header/logo_PNG.PNG" alt="Logo Doña Mantequilla" width="120" height="auto">
+                </a>
+            </div>
+    
+            <nav class="nav" aria-label="Navegación principal">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="gatos.html" class="nav-link"><i class='bx bxs-cat'></i> Gatos</a></li>
+                    <li><a href="perros.html" class="nav-link"><i class='bx bxs-dog'></i> Perros</a></li>
+                    <li><a href="registro.html" class="nav-link"><i class='bx bxs-user'></i> Mi Cuenta</a></li>
+                    <li><a href="contacto.html" class="nav-link"><i class='bx bxs-phone'></i> Contacto</a></li>
+                    <li class="cart-item">
+                        <a href="carrito.html" class="nav-link cart-icon" aria-label="Carrito de compras">
+                            <i class='bx bxs-cart'></i>
+                            <span class="numero-carrito" id="cuenta-carrito">0</span>
+                        </a>
+                    </li>
+                    <li>
+                        <button class="btn-logout" onclick="cerrarSesion()" aria-label="Cerrar sesión">
+                            <i class='bx bx-log-out'></i> Salir
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="container-form register main">
+        <div class="information">
+            <div class="info-childs">
+                <h2>Bienvenido</h2>
+                <p>Si ya eres parte de nuetra comunidad inicia Sesión aqui</p>
+                <input type="button" value="Iniciar Sesión" id="sign-in">
+            </div>
+        </div> 
+        <div class="form-information">
+            <div class="form-information-childs">
+                <h2>Crea una Cuenta</h2>
+                <form class="form form-register" id="form-register" novalidate>
+                    <div>
+                        <label>
+                            <i class='bx bxs-user'></i>
+                            <input type="text" id="userName" name="userName" placeholder="Nombre Usuario">
+                        </label>
+                    </div>
+                    <div>
+                       <label>
+                            <i class='bx bxs-envelope' ></i>
+                            <input type="email" id="userEmail" name="userEmail" placeholder="Correo Electronico">
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <i class='bx bxs-lock-alt' ></i>
+                            <input type="password" id="userPassword" name="userPassword" placeholder="Contraseña">
+                        </label>
+                    </div>
+                    <input type="hidden" name="rol" value="user">
+                    <button type="submit">Registrarse</button>
+                    
+                    <div class="alerta-Error">Todos los campos son Obligatorios</div>
+                    <div class="alerta-Exito">Te registraste correctamente</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container-form login hide main">
+        <div class="information">
+            <div class="info-childs">
+                <h2>!Bienvenido de Nuevo¡</h2>
+                <p>Quieres formar parte de nuetra comunidad registrate aqui</p>
+                <input type="submit" value="Registrarse" id="sign-up">
+            </div>
+        </div> 
+        <div class="form-information">
+            <div class="form-information-childs">
+                <h2>Inicia su Sesión</h2>
+                <form class="form form-login" novalidate>
+                    <div>
+                       <label>
+                            <i class='bx bxs-envelope' ></i>
+                            <input type="email" id="loginUserEmail" name="userEmail" placeholder="Correo Electronico">
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <i class='bx bxs-lock-alt' ></i>
+                            <input type="password" id="loginUserPassword" name="userPassword" placeholder="Contraseña">
+                        </label>
+                    </div>
+                    <button type="submit">Iniciar Sesión</button>
+                    <div class="alerta-Error">Todos los campos son Obligatorios</div>
+                    <div class="alerta-Exito">Iniciaste Sesión correctamente</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="../Imagenes/Header/logo_PNG.PNG" alt="Logo Doña Mantequilla" width="100" class="footer-logo">
+                <p class="footer-slogan">Dedicados al regaloneo de tus mascotas</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3 class="footer-title">Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="gatos.html">Productos para gatos</a></li>
+                    <li><a href="perros.html">Productos para perros</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                    <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-title">Contacto</h3>
+                <address>
+                    <p><i class='bx bxs-map'></i> Av. Mascotas Felices 123</p>
+                    <p><i class='bx bxs-phone'></i> +56 9 1234 5678</p>
+                    <p><i class='bx bxs-envelope'></i> hola@donamantequilla.cl</p>
+                </address>
+            </div>
+            
+            <div class="footer-social">
+                <h3 class="footer-title">Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class='bx bxl-instagram-alt'></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class='bx bxl-facebook-square'></i>
+                    </a>
+                    <a href="https://wa.me/56912345678" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class='bx bxl-whatsapp-square'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Doña Mantequilla. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="../js/login.js"></script>
+    <script src="../js/register.js"></script>
+    <script src="../js/scripSesión.js"></script>
+</body>
+</html>

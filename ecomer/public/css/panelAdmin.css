@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #12a19a;
+    --secondary-color: #24295a;
+    --accent-color: #3ab7b0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease-in-out;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-color);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+                    url(../Imagenes/body/perroygato.jpg);
+    color: var(--dark-color);
+    margin: 0;
+    padding: 0;
+}
+/* Header */
+.admin-header {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 0.8rem 2rem;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    border-radius: 8px;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.admin-nav .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.admin-nav .nav-links a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.admin-nav .nav-links a:hover,
+.admin-nav .nav-links a.active {
+    background-color: var(--accent-color);
+}
+
+
+.btn-logout {
+    background-color: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.btn-logout:hover {
+    background-color: var(--danger-color);
+}
+
+.hero .title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  animation: fadeInUp 1s ease-out;
+}

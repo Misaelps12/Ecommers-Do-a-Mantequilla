@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos - Doña Mantequilla</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/ecomer/public/css/panelAdmin.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="admin-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="../pages/panelAdmin.html" aria-label="Ir a inicio">
+                    <img src="/ecomer/public/Imagenes/Header/logo_PNG.PNG" alt="Logo Doña Mantequilla" width="120">
+                </a>
+                <h1>Panel de Administración</h1>
+            </div>
+            <nav class="admin-nav">
+                <ul class="nav-links">
+                    <li><a href="../panelAdmin.html"><i class='bx bx-home'></i> Inicio</a></li>
+                    <li><a href="../pages/pageAdmin/gestionProductos.html" class="active"><i class='bx bxs-package'></i> Productos</a></li>
+                    <li><a href="../pages/pageAdmin/gestionarUsuario.html"><i class='bx bxs-user'></i> Usuarios</a></li>
+                    <li>
+                        <button class="btn-logout" onclick="cerrarSesion()">
+                            <i class='bx bx-log-out'></i> Salir
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+
+    <section class="hero">
+        <h2 class="title">Bienvenido Admin</h2>
+    </section>
+
+    <footer>
+    </footer>
+    
+    <script src="/app/index.js"></script>
+    <script src="../js/cerraSesion.js"></script>
+</body>
+</html>
